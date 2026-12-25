@@ -1,0 +1,2 @@
+"""Individual Streamlit navigation pages."""
+
